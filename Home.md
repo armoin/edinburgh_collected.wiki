@@ -19,7 +19,7 @@ Welcome to the edinburgh_collected wiki! It contains documentation on various fe
 * [Adding a memory](Adding-a-memory)
 * [A note on moderation](A-note-on-moderation)
 * [Adding a scrapbook](Adding-a-scrapbook)
-* [Commenting](commenting)
+* [Commenting](Commenting)
 
 # Admin-facing features
 
