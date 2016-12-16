@@ -4,7 +4,7 @@ Welcome to the edinburgh_collected wiki! It contains documentation on various fe
 
 ## When not signed in
 
-* The home page
+* [The home page](The-Home-page)
 * Viewing memories
 * Viewing scrapbooks
 * Viewing user/group pages
