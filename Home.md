@@ -5,27 +5,27 @@ Welcome to the edinburgh_collected wiki! It contains documentation on various fe
 ## When not signed in
 
 * [The home page](The-Home-page)
-* Viewing memories
-* Viewing scrapbooks
-* Viewing user/group pages
-* Searching
-* Filtering
+* [Viewing memories](Viewing-memories)
+* [Viewing scrapbooks](Viewing-scrapbooks)
+* [Viewing user pages](Viewing-user-pages)
+* [Searching](Searching)
+* [Filtering](Filtering)
 
 ## When signed in
 
-* Getting started
-* My account
-* My collection
-* Adding a memory
-* Moderation
-* Adding a scrapbook
-* Commenting
+* [Getting started](Getting-started)
+* [My account](My-account)
+* [My collection](My-collection)
+* [Adding a memory](Adding-a-memory)
+* [A note on moderation](A-note-on-moderation)
+* [Adding a scrapbook](Adding-a-scrapbook)
+* [Commenting](commenting)
 
 # Admin-facing features
 
-* Moderation - Memories
-* Moderation - Scrapbooks
-* Moderation - Users
-* CMS
+* [Moderating memories](Moderating-memories)
+* [Moderating scrapbooks](Moderating-scrapbooks)
+* [Moderating users](Moderating-users)
+* [CMS](CMS)
 
 # Developer notes
