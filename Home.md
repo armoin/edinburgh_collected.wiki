@@ -19,10 +19,12 @@ Welcome to the edinburgh_collected wiki! It contains documentation on various fe
 * [My account](My-account)
 * [My collection](My-collection)
 * [Adding a memory](Adding-a-memory)
+* [A note on moderation](A-note-on-moderation)
 * [Editing a memory](Editing-a-memory)
 * [Deleting a memory](Deleting-a-memory)
-* [A note on moderation](A-note-on-moderation)
 * [Adding a scrapbook](Adding-a-scrapbook)
+* [Editing a scrapbook](Editing-a-scrapbook)
+* [Deleting a scrapbook](Deleting-a-scrapbook)
 * [Commenting](Commenting)
 
 # Admin-facing features
