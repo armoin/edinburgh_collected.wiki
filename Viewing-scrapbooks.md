@@ -10,6 +10,6 @@ At the top of the View scrapbook page there is a back button that will take you 
 
 If you are the owner of the scrapbook (or are an administrator) you will be see a further 3 buttons.
 
-1. The Delete button will let you delete the scrapbook. Deleting a scrapbook does not delete any of the attached memories.
+1. The Delete button will let you [[delete the scrapbook|Deleting a scrapbook]].
 1. The Edit button will let you [[edit the scrapbook|Editing a scrapbook]].
 1. The Add memories button will let you [[add more memories to the scrapbook|Adding a memory to a scrapbook]]
