@@ -1,1 +1,1 @@
-TODO
+The View scrapbook page lets you see the contents for the selected scrapbook.
