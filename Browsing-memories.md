@@ -1,1 +1,7 @@
-TODO
+Clicking on the "Browse" link in the top navigation bar will open the Browse memories page. This page allows visitors to view any memory on the site that has been approved by moderators (see [[A note on moderation]] for more info).
+
+The Browse memories page is designed to show 30 memories at a time. More memories can be seen by using the page links at the top and bottom of the current batch of memories. The "First" link takes you to the page with the most recent memories and the "Last" link to the page with the oldest memories. "Next" and "Prev" move you backwards and forwards through the memories respectively. Please note that "newest" and "oldest" refers to when the memory was uploaded to Edinburgh Collected, not to the subject material.
+
+At the top of the page there are buttons to let you swap between browsing memories and [[scrapbooks|Browsing scrapbooks]] and a button to let you [[add a memory|Adding a memory]]. Please note that you need to be [[signed in|Authentication]] in order to add a memory.
+
+When you hover over each memory in the list you will see two buttons appear. The "+ scrapbook" button will let you [[add that memory to a scrapbook|Adding a memory to a scrapbook]], providing that you are [[signed in|Authentication]]. The "View" button will take you to the [[View memory page|Viewing memories]] for that memory.
