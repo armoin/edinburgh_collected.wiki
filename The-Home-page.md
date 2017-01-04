@@ -1,4 +1,4 @@
-The purpose of the Home page is to serve both as a landing page for the site and also to give people a taste of what Edinburgh Collected is all about. Content can be changed from from [CMS section of the admin area](TODO: link to admin CMS page)
+The purpose of the Home page is to serve both as a landing page for the site and also to give people a taste of what Edinburgh Collected is all about. Content can be changed from from [[CMS section of the admin area|CMS]]
 
 ## Featured Memory
 
