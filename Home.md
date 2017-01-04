@@ -5,7 +5,9 @@ Welcome to the edinburgh_collected wiki! It contains documentation on various fe
 ## When not signed in
 
 * [The home page](The-Home-page)
+* [Browsing memories](Browsing-memories)
 * [Viewing memories](Viewing-memories)
+* [Browsing scrapbooks](Browsing-scrapbooks)
 * [Viewing scrapbooks](Viewing-scrapbooks)
 * [Viewing user pages](Viewing-user-pages)
 * [Searching](Searching)
