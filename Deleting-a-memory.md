@@ -1,0 +1,1 @@
+Please note that deleting a memory will remove it from Edinburgh Collected completely, including from any scrapbooks that contain the memory. If the memory has been selected to be shown on the home page you will not be able to delete it without contacting the site administrators. This is to prevent people accidentally deleting something that the home page depends upon.
