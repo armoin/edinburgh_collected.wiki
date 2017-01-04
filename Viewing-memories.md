@@ -4,7 +4,7 @@ If you are not signed in you will only see a Back button that will take you back
 
 If you are signed in you will also see an "Add to scrapbook +" button. This lets you [[add the memory to one of your scrapbooks|Adding a memory to a scrapbook]].
 
-If you own the memory that you are viewing then you will also see buttons to [[Edit the memory|Editing a memory]] or to Delete it. Please note that deleting a memory will remove it from Edinburgh Collected completely, including from any scrapbooks that contain the memory. If the memory has been selected to be shown on the home page you will not be able to delete it without contacting the site administrators. This is to prevent people accidentally deleting something that the home page depends upon.
+If you own the memory that you are viewing then you will also see buttons to [[Edit the memory|Editing a memory]] or to [[Delete it|Deleting a memory]]. 
 
 Underneath the action bar the main content for the memory is displayed. If the memory is a Picture memory, the main content will be the associated image. If the memory is a Written memory then the main content will be the memory's description.
 
