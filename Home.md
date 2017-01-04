@@ -19,6 +19,8 @@ Welcome to the edinburgh_collected wiki! It contains documentation on various fe
 * [My account](My-account)
 * [My collection](My-collection)
 * [Adding a memory](Adding-a-memory)
+* [Editing a memory](Editing-a-memory)
+* [Deleting a memory](Deleting-a-memory)
 * [A note on moderation](A-note-on-moderation)
 * [Adding a scrapbook](Adding-a-scrapbook)
 * [Commenting](Commenting)
